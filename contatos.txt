@@ -1,0 +1,5 @@
+Roberto Porto,Santa Rita do Sapucai,Minas Gerais,Brasil,888888888 
+Stephen Curry,Akron,Ohio,EUA,151515151 
+Lebron James,Akron,Ohio,EUA,676767676 
+Arthur Coimbra,Rio de Janeiro,Rio de Janeiro,Brasil,232323232 
+Jose Leandro Ferreira,Cabo Frio,Rio de Janeiro,Brasil,222222222 
